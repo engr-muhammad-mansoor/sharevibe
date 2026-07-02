@@ -96,7 +96,7 @@ A comprehensive full-stack social media application built with the MERN stack, f
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/sharevibe.git
+git clone https://github.com/engr-muhammad-mansoor/sharevibe.git
 cd sharevibe
 ```
 
